@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background: linear-gradient(#111, #000);
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    margin: 10px;
+}
+
+.controls {
+    margin: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+#piano {
+    display: flex;
+    position: relative;
+    margin: 20px;
+    height: 250px;
+}
+
+/* Белые клавиши */
+.white {
+    width: 60px;
+    height: 250px;
+    background: linear-gradient(#fff, #ddd);
+    border: 1px solid #aaa;
+    position: relative;
+    z-index: 1;
+}
+
+.white:active {
+    background: #ccc;
+}
+
+/* Черные клавиши (как на примере) */
+.black {
+    width: 40px;
+    height: 150px;
+    background: linear-gradient(#222, #000);
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    border-radius: 0 0 6px 6px;
+}
+
+.black:active {
+    background: #444;
+}
+
+#piano {
+    display: flex;
+    position: relative;
+    overflow-x: auto;
+    height: 250px;
+    padding-bottom: 20px;
+}
+
+/* чтобы клавиши не сжимались */
+.white {
+    min-width: 60px;
+}
+
+/* корректная позиция черных */
+.black {
+    position: absolute;
+    width: 40px;
+    height: 150px;
+    background: linear-gradient(#222, #000);
+    z-index: 2;
+}
+
+ .label {
+    position: absolute;
+    bottom: 5px;
+    font-size: 12px;
+    color: black;
+    width: 100%;
+    text-align: center;
+    display: none;
+}
+
+.recording {
+    background: rgb(239, 66, 66) !important;
+}

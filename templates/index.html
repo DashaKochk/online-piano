@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Онлайн пианино</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1>Онлайн пианино</h1>
+
+<div class="controls">
+    <button onclick="startRecording()">● Запись</button>
+    <button id="recordBtn" onclick="startRecording()">🔴</button>
+    <button onclick="stopRecording()">■ Стоп</button>
+    <button onclick="playRecording()">▶ Воспроизведение</button>
+    <button onclick="saveRecording()"> Сохранить</button>
+    <button onclick="toggleLabels()">Подписи нот</button>
+    <input type="file" id="fileInput">
+</div>
+
+<div id="piano"></div>
+
+<script src="{{ url_for('static', filename='js/audio.js') }}"></script>
+<script src="{{ url_for('static', filename='js/piano.js') }}"></script>
+<script src="{{ url_for('static', filename='js/recorder.js') }}"></script>
+
+</body>
+</html>
